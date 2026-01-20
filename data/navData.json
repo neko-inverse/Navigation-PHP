@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "id": "1",
+      "name": "开发工具",
+      "icon": "💻",
+      "sort": 1,
+      "status": "active",
+      "websites": [
+        {
+          "id": "1-1",
+          "name": "GitHub",
+          "url": "https://github.com",
+          "icon": "📦",
+          "description": "代码托管平台",
+          "sort": 1
+        },
+        {
+          "id": "1-2",
+          "name": "Stack Overflow",
+          "url": "https://stackoverflow.com",
+          "icon": "❓",
+          "description": "技术问答社区",
+          "sort": 2
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "设计资源",
+      "icon": "🎨",
+      "sort": 2,
+      "status": "active",
+      "websites": [
+        {
+          "id": "2-1",
+          "name": "Figma",
+          "url": "https://www.figma.com",
+          "icon": "🎨",
+          "description": "界面设计工具",
+          "sort": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# 禁止直接访问此目录下的所有文件
+Deny from all
+
+# 允许PHP脚本访问
+<Files ~ "\.php$">
+    Allow from all
+</Files>
